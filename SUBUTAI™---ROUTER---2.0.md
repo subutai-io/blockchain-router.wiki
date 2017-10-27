@@ -12,14 +12,14 @@ With the GPU, PL side interfaces and the PL DDR4 options, the device is also tar
 
 ### **Specification Overview**
 
-Zynq Ultrascale+ MPSoC: Quad-Core ARM Cortex-A53 (1.5Ghz), Dual-Core ARM Cortex-R5 Real Time Processing Unit (600Mhz), ARM Mali™-400 MP2 Graphics Processing Unit (667Mhz GPU)
-Programmable Logic side: 154K System Logic cells, 360 DSP slices, 7.6 Mb BRAMs
-2x DDR4 SODIMM 4-8GB connected to Processor Subsystem (PS) and Programmable Logic (PL)
-1x SATA 3.0, 1x USB 3.0 Host Interface, 4x RAID-10 eMMC (controlled by FPGA) (256GB each at 800Mb/s) 
-Open source eMMC host controller ip core
-5 port Layer 2 Controlled Gigabit Ethernet Switch
-1x Wi-Fi 802.11 b/g/n + Bluetooth 4.0 LE Interface
-1x Raspberry Pi, 1x Arduino Uno R3, and 5x PMOD expansions connected to FPGA PL I/Os fully compatible with Raspberry Pi 3, Arduino Uno r3 shields and PMOD pinout.
-1x Trusted Platform Module 2.0 Security Chip Header (For Wallet Keys & Network HSM)
-1x Debug UART, 1x Mini Display Adapter, Subutai 6.x Firmware ready
-Wide range power input (9-36V), maximum power consumption of 18W
+* Zynq Ultrascale+ MPSoC: Quad-Core ARM Cortex-A53 (1.5Ghz), Dual-Core ARM Cortex-R5 Real Time Processing Unit (600Mhz), ARM Mali™-400 MP2 Graphics Processing Unit (667Mhz GPU)
+* Programmable Logic side: 154K System Logic cells, 360 DSP slices, 7.6 Mb BRAMs
+* 2x DDR4 SODIMM 4-8GB connected to Processor Subsystem (PS) and Programmable Logic (PL)
+* 1x SATA 3.0, 1x USB 3.0 Host Interface, 4x RAID-10 eMMC (controlled by FPGA) (256GB each at 800Mb/s) 
+* Open source eMMC host controller ip core
+* 5 port Layer 2 Controlled Gigabit Ethernet Switch
+* 1x Wi-Fi 802.11 b/g/n + Bluetooth 4.0 LE Interface
+* 1x Raspberry Pi, 1x Arduino Uno R3, and 5x PMOD expansions connected to FPGA PL I/Os fully compatible with Raspberry Pi 3, Arduino Uno r3 shields and PMOD pinout.
+* 1x Trusted Platform Module 2.0 Security Chip Header (For Wallet Keys & Network HSM)
+* 1x Debug UART, 1x Mini Display Adapter, Subutai 6.x Firmware ready
+* Wide range power input (9-36V), maximum power consumption of 18W
