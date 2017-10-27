@@ -1,4 +1,4 @@
-**Introduction**
+### **Introduction**
 The Subutai™ Router 2.0 is a powerful broadband cloud router and IoT platform with a FOSSH design available at the GitHub. It uses the most advanced MPSoC available on the market: a Xilinx Zynq UltraScale+ with two SODIMM DDR4 RAM slots; first one for the processing side, the second one for the programming logic for a total capacity of 16GB. It has enough logic cells and RAM to mine Ethereum tokens while also functioning as a plug n play Subutai Appliance and broadband router. It is multi-functional, and built to remain competitive well into the future with the prevalence of 5G and 100GB Ethernet technologies.
 
 The router was designed to be extremely flexible, as the Swiss Army Knife for IoT and industrial automation applications. The board hosts a plethora of expansion header: one Raspberry Pi, one Arduino Uno R3, and five PMOD connectors allowing it to use thousands of sensors, buses, actuators, and devices available for these platforms. All connectors attach directly to the PL FPGA I/Os with maximum flexibility for designers making it the de facto standard development and prototyping platform for IoT and industrial automation applications.
@@ -10,7 +10,7 @@ The Subutai™ Router 2.0 will also be widely used as a network telemetry and an
 With the GPU, PL side interfaces and the PL DDR4 options, the device is also targeting the machine learning and AI applications for network telemetry, computer vision and IoT devices’ domain.
 
 
-**Specification Overview**
+### **Specification Overview**
 
 Zynq Ultrascale+ MPSoC: Quad-Core ARM Cortex-A53 (1.5Ghz), Dual-Core ARM Cortex-R5 Real Time Processing Unit (600Mhz), ARM Mali™-400 MP2 Graphics Processing Unit (667Mhz GPU)
 Programmable Logic side: 154K System Logic cells, 360 DSP slices, 7.6 Mb BRAMs
