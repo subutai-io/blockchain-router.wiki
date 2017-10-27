@@ -9,6 +9,7 @@ The Subutai™ Router 2.0 will also be widely used as a network telemetry and an
 With the GPU, PL side interfaces and the PL DDR4 options, the device is also targeting the machine learning and AI applications for network telemetry, computer vision and IoT devices’ domain.
 
 **Specification Overview**
+
 Zynq Ultrascale+ MPSoC: Quad-Core ARM Cortex-A53 (1.5Ghz), Dual-Core ARM Cortex-R5 Real Time Processing Unit (600Mhz), ARM Mali™-400 MP2 Graphics Processing Unit (667Mhz GPU)
 Programmable Logic side: 154K System Logic cells, 360 DSP slices, 7.6 Mb BRAMs
 2x DDR4 SODIMM 4-8GB connected to Processor Subsystem (PS) and Programmable Logic (PL)
