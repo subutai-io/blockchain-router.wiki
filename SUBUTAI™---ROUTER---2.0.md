@@ -1,3 +1,4 @@
+**Introduction**
 The Subutai™ Router 2.0 is a powerful broadband cloud router and IoT platform with a FOSSH design available at the GitHub. It uses the most advanced MPSoC available on the market: a Xilinx Zynq UltraScale+ with two SODIMM DDR4 RAM slots; first one for the processing side, the second one for the programming logic for a total capacity of 16GB. It has enough logic cells and RAM to mine Ethereum tokens while also functioning as a plug n play Subutai Appliance and broadband router. It is multi-functional, and built to remain competitive well into the future with the prevalence of 5G and 100GB Ethernet technologies.
 
 The router was designed to be extremely flexible, as the Swiss Army Knife for IoT and industrial automation applications. The board hosts a plethora of expansion header: one Raspberry Pi, one Arduino Uno R3, and five PMOD connectors allowing it to use thousands of sensors, buses, actuators, and devices available for these platforms. All connectors attach directly to the PL FPGA I/Os with maximum flexibility for designers making it the de facto standard development and prototyping platform for IoT and industrial automation applications.
@@ -7,6 +8,7 @@ When integrated into Subutai platform, one can host any resource that is connect
 The Subutai™ Router 2.0 will also be widely used as a network telemetry and analyzer with its powerful PL architecture. The secure boot options enable the device to be used as a personal router. The high capacity (up to 256 GB) eMMC storage devices which are controlled by the open source ip cores implemented in the PL side acts as a secure blackbox logger, a data diode, and an FPGA+flash platform to enable the developer+user to implement a micro filesystem wrapper that is fully implemented in the PL eMMC host controller ip core.
 
 With the GPU, PL side interfaces and the PL DDR4 options, the device is also targeting the machine learning and AI applications for network telemetry, computer vision and IoT devices’ domain.
+
 
 **Specification Overview**
 
