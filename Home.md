@@ -16,7 +16,7 @@ Welcome to the subutai-router wiki!
 
 **USB Device Interfaces - Video Streaming with gstreamer**   
 
-**SATA Interface - Using an External SSD Storage **   
+**SATA Interface - Using an External SSD Storage**   
 
-**PL DDR Memory - Userspace PL DDR Memory Application **   
+**PL DDR Memory - Userspace PL DDR Memory Application**   
 
