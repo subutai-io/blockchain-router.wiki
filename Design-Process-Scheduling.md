@@ -1,4 +1,4 @@
-A. The Design Process (Schematic Design + Component Footprint Libraries):  
+# A. The Design Process (Schematic Design + Component Footprint Libraries):  
 1- Power Design  
   1.1- Zynq IO Bank Voltages  
   1.2- All IC Voltages including DDR SODIMMS, MAC PHYs, USB 2 PHY, WIFI+BT4.0, eMMCs and so on  
@@ -17,6 +17,6 @@ A. The Design Process (Schematic Design + Component Footprint Libraries):
 14- PL eMMC array interface  
 15- TPM interface for PL  
 
-B. Layout of PCB  
+# B. Layout of PCB  
 
-C. Routing of PCB  
+# C. Routing of PCB  
