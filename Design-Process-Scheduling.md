@@ -3,12 +3,12 @@
 1.1- Zynq IO Bank Voltages  
 DONE, power up sequencing has been done 
 1.2- All IC Voltages including DDR SODIMMS, MAC PHYs, USB 2 PHY, WIFI+BT4.0, eMMCs and so on  
-The USB 5V will be added on 23.11.2017 (Issue #43)
+The USB 5V will be added on 23.11.2017 (Issue [43](https://github.com/subutai-io/subutai-router/issues/43))
 All other voltages have been added in the power circuit design
 1. PS SODIMM   
 DONE
 1. PL SODIMM  
-This part has been added to the design but the PL pins couldn't be decided as it should be decided looking at a Vivado design pl ddr controller generation
+This part has been added to the design but the PL pins couldn't be decided as it should be decided looking at a Vivado design pl ddr controller generation (Issue [22](https://github.com/subutai-io/subutai-router/issues/22))
 1. MAC-1 (RGMII) interface for Zynq PS  
 DONE
 1. MAC-2 (RGMII) interface for Switch  
@@ -24,19 +24,19 @@ DONE
 1. WIFI and BT4.0 interface for Zynq (Wifi to PS sdio, BT4.0 to PL)  
 DONE
 1. Clock Synthesizer for GTR  
-Will be added on 23.11.2017 Issue #39
+Will be added on 23.11.2017 (Issue [39](https://github.com/subutai-io/subutai-router/issues/39))
 1. JTAG interface for QSPI 
 DONE 
 1. Boot microSD interface for Zynq PS SDIO  
-Will be added on 23.11.2017 (Issue #42)
+Will be added on 23.11.2017 (Issue [42](https://github.com/subutai-io/subutai-router/issues/42))
 1. PL eMMC array interface 
 DONE 
 1. TPM interface for PL  
 DONE
 1. Arduino,PMOD and Raspberry Expansion interfaces
-Raspberry expansion connector will be added on 23.11.2017 (Issue #4)
+Raspberry expansion connector will be added on 23.11.2017 (Issue [4](https://github.com/subutai-io/subutai-router/issues/4))
 
-# B. Layout of PCB   (Issue #23)
+# B. Layout of PCB   (Issue [23](https://github.com/subutai-io/subutai-router/issues/23))
 The layout of components has been done with %70 percentage. The layout is expected to be finished after the clock synthesizer, USB3 connector and i2c expander and i2c multiplexer ics which are used for clock synth circuit and peripheral reset pins. This layout is expected to be finished on 28.11.2017
-# C. Routing of PCB   (Issue #24)
+# C. Routing of PCB   (Issue [24](https://github.com/subutai-io/subutai-router/issues/24))
 The routing is started for the finished layout components but the PL sodimm io pins haven't been decided yet and so it is very important to decide the routing strategy as well as the stack up plan of the pcb. So, the routing is now paused and it will be casceded process of layout of components. The routing process will restart after 28.11.2017 and it will be finished on 22nd of December at "worst case". In the obtimistic case which includes we find the PL SODIMM pins for PL DDR controller, it is planned to be finished in 15th December 2017.  **The blocker or retarder issue deviating us from expected schedule is, Ultrazed Evaluation kit which comes with the Vivado 2017 Ultrascale Edition, which will give the pinout of the PL ddr controller.**
