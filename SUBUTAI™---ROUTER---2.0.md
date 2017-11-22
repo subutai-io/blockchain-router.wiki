@@ -25,4 +25,4 @@ With the GPU, PL side interfaces and the PL DDR4 options, the device is also tar
 * Wide range power input (9-36V), maximum power consumption of 18W
 
 ### **Block Diagram**
-![](https://ibb.co/bCT5YR)
+![](https://github.com/subutai-io/subutai-router/blob/master/PCB/SRv2.0/Documents/Screenshot%20from%202017-11-22%2023-14-22.png)
