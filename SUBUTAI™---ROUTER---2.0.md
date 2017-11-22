@@ -26,3 +26,8 @@ With the GPU, PL side interfaces and the PL DDR4 options, the device is also tar
 
 ### **Block Diagram**
 ![](https://github.com/subutai-io/subutai-router/blob/master/PCB/SRv2.0/Documents/Screenshot%20from%202017-11-22%2023-14-22.png)
+
+### **The Boot Process**
+The Subutai Router v2.0 will optionally be booted from microSD or QSPI Flash. The On chip bootloader will boot from the selected device, then system will jump to the FSBL, u-boot and the linux kernel. The RFS may optionally be within the QSPI flash, be as a RAMDISK, or within the eMMC array connected to the PL side. In order for the PL side eMMC array be the storage device, the user should have the FPGA design having the eMMC host controller ip cores, and the devicetree blob properly assigned for this. The detail process exists in "". The information about the boot select jumpers also can be seen in the "".
+
+The repository for the boot image and RFS sources are in "".
