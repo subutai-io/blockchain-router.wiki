@@ -23,3 +23,6 @@ With the GPU, PL side interfaces and the PL DDR4 options, the device is also tar
 * 1x Trusted Platform Module 2.0 Security Chip Header (For Wallet Keys & Network HSM)
 * 1x Debug UART, 1x Mini Display Adapter, Subutai 6.x Firmware ready
 * Wide range power input (9-36V), maximum power consumption of 18W
+
+### **Block Diagram**
+![](https://ibb.co/bCT5YR)
