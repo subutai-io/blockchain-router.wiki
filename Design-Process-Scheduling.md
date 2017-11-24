@@ -3,7 +3,7 @@
 1.1- Zynq IO Bank Voltages  
 DONE, power up sequencing has been done 
 1.2- All IC Voltages including DDR SODIMMS, MAC PHYs, USB 2 PHY, WIFI+BT4.0, eMMCs and so on  
-The USB 5V will be added on 23.11.2017 (Issue [43](https://github.com/subutai-io/subutai-router/issues/43))
+The USB 5V will be added on 26.11.2017 (Issue [43](https://github.com/subutai-io/subutai-router/issues/43))
 All other voltages have been added in the power circuit design
 1. PS SODIMM   
 DONE
@@ -24,17 +24,17 @@ DONE
 1. WIFI and BT4.0 interface for Zynq (Wifi to PS sdio, BT4.0 to PL)  
 DONE
 1. Clock Synthesizer for GTR  
-Will be added on 23.11.2017 (Issue [39](https://github.com/subutai-io/subutai-router/issues/39))
+Will be added on 26.11.2017 (Issue [39](https://github.com/subutai-io/subutai-router/issues/39))
 1. JTAG interface for QSPI 
 DONE 
 1. Boot microSD interface for Zynq PS SDIO  
-Will be added on 23.11.2017 (Issue [42](https://github.com/subutai-io/subutai-router/issues/42))
+Will be added on 26.11.2017 (Issue [42](https://github.com/subutai-io/subutai-router/issues/42))
 1. PL eMMC array interface 
 DONE 
 1. TPM interface for PL  
 DONE
 1. Arduino,PMOD and Raspberry Expansion interfaces
-Raspberry expansion connector will be added on 23.11.2017 (Issue [4](https://github.com/subutai-io/subutai-router/issues/4))
+Raspberry expansion connector will be added on 26.11.2017 (Issue [4](https://github.com/subutai-io/subutai-router/issues/4))
 
 # B. Layout of PCB   (Issue [23](https://github.com/subutai-io/subutai-router/issues/23))
 The layout of components has been done with %70 percentage. The layout is expected to be finished after the clock synthesizer, USB3 connector and i2c expander and i2c multiplexer ics which are used for clock synth circuit and peripheral reset pins. This layout is expected to be finished on 28.11.2017
