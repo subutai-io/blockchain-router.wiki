@@ -8,7 +8,7 @@ All other voltages have been added in the power circuit design
 1. PS SODIMM   
 DONE
 1. PL SODIMM  
-This part has been added to the design but the PL pins couldn't be decided as it should be decided looking at a Vivado design pl ddr controller generation (Issue [22](https://github.com/subutai-io/subutai-router/issues/22))
+This part has been added to the design but the PL pins couldn't be decided as it should be decided looking at a Vivado design pl ddr controller generation (Issue [22](https://github.com/subutai-io/subutai-router/issues/22)-> DONE)
 1. MAC-1 (RGMII) interface for Zynq PS  
 DONE
 1. MAC-2 (RGMII) interface for Switch  
