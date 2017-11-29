@@ -2,7 +2,7 @@
 
 **[Subutai Router Main Page](https://github.com/subutai-io/subutai-router/wiki/SUBUTAI%E2%84%A2---ROUTER---2.0)**   
 
-**[Subutai Router Design](https://github.com/subutai-io/subutai-router/wiki/Design-Process-Scheduling)**
+**[Subutai Router Design Process](https://github.com/subutai-io/subutai-router/wiki/Design-Process-Scheduling)**
 
 **First Time Boot Process & Boot and RFS Sources**   
 
