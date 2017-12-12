@@ -9,6 +9,7 @@ All other voltages have been added in the power circuit design
 DONE
 1. PL SODIMM  
 This part has been added to the design but the PL pins couldn't be decided as it should be decided looking at a Vivado design pl ddr controller generation (Issue [22](https://github.com/subutai-io/subutai-router/issues/22)-> DONE)
+DONE
 1. MAC-1 (RGMII) interface for Zynq PS  
 DONE
 1. MAC-2 (RGMII) interface for Switch  
@@ -25,6 +26,7 @@ DONE
 DONE
 1. Clock Synthesizer for GTR  
 Will be added on 26.11.2017 (Issue [39](https://github.com/subutai-io/subutai-router/issues/39))
+DONE
 1. JTAG interface for QSPI 
 DONE 
 1. Boot microSD interface for Zynq PS SDIO  
@@ -35,6 +37,7 @@ DONE
 DONE
 1. Arduino,PMOD and Raspberry Expansion interfaces
 Raspberry expansion connector will be added on 26.11.2017 (Issue [4](https://github.com/subutai-io/subutai-router/issues/4))
+DONE
 
 # B. Layout of PCB   (Issue [23](https://github.com/subutai-io/subutai-router/issues/23))
 The layout of components has been done with %70 percentage. The layout is expected to be finished after the clock synthesizer, USB3 connector and i2c expander and i2c multiplexer ics which are used for clock synth circuit and peripheral reset pins. This layout is expected to be finished on 28.11.2017
