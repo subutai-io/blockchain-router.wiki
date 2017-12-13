@@ -2,8 +2,7 @@
 1. Power Design  
 1.1- Zynq IO Bank Voltages  
 _**DONE**_, power-up sequencing has been done    
-1.2- All IC Voltages including DDR SODIMMS, MAC PHYs, USB 2 PHY, WIFI+BT4.0, eMMCs and so on  
-The USB 5V will be added on 26.11.2017 (Issue [43](https://github.com/subutai-io/subutai-router/issues/43))
+1.2- All IC Voltages including DDR SODIMMS, MAC PHYs, USB 2 PHY, WIFI+BT4.0, eMMCs and so on. The USB 5V will be added on 26.11.2017 (Issue [43](https://github.com/subutai-io/subutai-router/issues/43))
 All other voltages have been added in the power circuit design   
 1.3 PS SODIMM   
 _**DONE**_  
