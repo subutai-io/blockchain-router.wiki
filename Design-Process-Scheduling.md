@@ -5,38 +5,38 @@ _**DONE**_, power-up sequencing has been done
 1.2- All IC Voltages including DDR SODIMMS, MAC PHYs, USB 2 PHY, WIFI+BT4.0, eMMCs and so on  
 The USB 5V will be added on 26.11.2017 (Issue [43](https://github.com/subutai-io/subutai-router/issues/43))
 All other voltages have been added in the power circuit design
-1. PS SODIMM   
+1.3 PS SODIMM   
 _**DONE**_
-1. PL SODIMM  
+1.4 PL SODIMM  
 This part has been added to the design but the PL pins couldn't be decided as it should be decided looking at a Vivado design pl DDR controller generation (Issue [22](https://github.com/subutai-io/subutai-router/issues/22)-> DONE)
 _**DONE**_
-1. MAC-1 (RGMII) interface for Zynq PS  
+1.5 MAC-1 (RGMII) interface for Zynq PS  
 _**DONE**_
-1. MAC-2 (RGMII) interface for Switch  
+1.6 MAC-2 (RGMII) interface for Switch  
 _**DONE**_
-1. USB UART (debug) interface for Zynq PS  
+1.7 USB UART (debug) interface for Zynq PS  
 _**DONE**_
-1. USB-2 interface for Zynq PS  
+1.8 USB-2 interface for Zynq PS  
 _**DONE**_
-1. USB-3 interface for Zynq PS  
+1.9 USB-3 interface for Zynq PS  
 _**DONE**_
-1. SATA interface for Zynq PS  
+1.10 SATA interface for Zynq PS  
 _**DONE**_
-1. WIFI and BT4.0 interface for Zynq (Wifi to PS sdio, BT4.0 to PL)  
+1.11 WIFI and BT4.0 interface for Zynq (Wifi to PS sdio, BT4.0 to PL)  
 _**DONE**_
-1. Clock Synthesizer for GTR  
+1.12 Clock Synthesizer for GTR  
 Will be added on 26.11.2017 (Issue [39](https://github.com/subutai-io/subutai-router/issues/39))
 _**DONE**_
-1. JTAG interface for QSPI 
+1.13 JTAG interface for QSPI 
 _**DONE**_
-1. Boot microSD interface for Zynq PS SDIO  
+1.14 Boot microSD interface for Zynq PS SDIO  
 Will be added on 26.11.2017 (Issue [42](https://github.com/subutai-io/subutai-router/issues/42))   
 _**DONE**_
-1. PL eMMC array interface 
+1.15 PL eMMC array interface 
 _**DONE**_
-1. TPM interface for PL  
+1.16 TPM interface for PL  
 _**DONE**_
-1. Arduino, PMOD and Raspberry Expansion interfaces
+1.17 Arduino, PMOD and Raspberry Expansion interfaces
 Raspberry expansion connector will be added on 26.11.2017 (Issue [4](https://github.com/subutai-io/subutai-router/issues/4))
 _**DONE**_
 
