@@ -1,44 +1,44 @@
 # A. The Design Process (Schematic Design + Component Footprint Libraries):  
 1. Power Design  
 1.1- Zynq IO Bank Voltages  
-DONE, power-up sequencing has been done 
+_**DONE**_, power-up sequencing has been done 
 1.2- All IC Voltages including DDR SODIMMS, MAC PHYs, USB 2 PHY, WIFI+BT4.0, eMMCs and so on  
 The USB 5V will be added on 26.11.2017 (Issue [43](https://github.com/subutai-io/subutai-router/issues/43))
 All other voltages have been added in the power circuit design
 1. PS SODIMM   
-DONE
+_**DONE**_
 1. PL SODIMM  
 This part has been added to the design but the PL pins couldn't be decided as it should be decided looking at a Vivado design pl DDR controller generation (Issue [22](https://github.com/subutai-io/subutai-router/issues/22)-> DONE)
-DONE
+_**DONE**_
 1. MAC-1 (RGMII) interface for Zynq PS  
-DONE
+_**DONE**_
 1. MAC-2 (RGMII) interface for Switch  
-DONE
+_**DONE**_
 1. USB UART (debug) interface for Zynq PS  
-DONE
+_**DONE**_
 1. USB-2 interface for Zynq PS  
-DONE
+_**DONE**_
 1. USB-3 interface for Zynq PS  
-DONE
+_**DONE**_
 1. SATA interface for Zynq PS  
-DONE
+_**DONE**_
 1. WIFI and BT4.0 interface for Zynq (Wifi to PS sdio, BT4.0 to PL)  
-DONE
+_**DONE**_
 1. Clock Synthesizer for GTR  
 Will be added on 26.11.2017 (Issue [39](https://github.com/subutai-io/subutai-router/issues/39))
-DONE
+_**DONE**_
 1. JTAG interface for QSPI 
-DONE 
+_**DONE**_
 1. Boot microSD interface for Zynq PS SDIO  
 Will be added on 26.11.2017 (Issue [42](https://github.com/subutai-io/subutai-router/issues/42))   
-DONE
+_**DONE**_
 1. PL eMMC array interface 
-DONE 
+_**DONE**_
 1. TPM interface for PL  
-DONE
+_**DONE**_
 1. Arduino, PMOD and Raspberry Expansion interfaces
 Raspberry expansion connector will be added on 26.11.2017 (Issue [4](https://github.com/subutai-io/subutai-router/issues/4))
-DONE
+_**DONE**_
 
 # B. Layout of PCB   (Issue [23](https://github.com/subutai-io/subutai-router/issues/23))
 The layout of components has been done with %70 percentage. The layout is expected to be finished after the clock synthesizer, USB3 connector and i2c expander and i2c multiplexer IC's which are used for clock synth circuit and peripheral reset pins. This layout is expected to be finished on 28.11.2017
