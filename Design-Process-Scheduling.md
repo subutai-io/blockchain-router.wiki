@@ -26,7 +26,7 @@ _**DONE**_
 1.12 Clock Synthesizer for GTR  
 Will be added on 26.11.2017 (Issue [39](https://github.com/subutai-io/subutai-router/issues/39))   
 _**DONE**_   
-1.13 JTAG interface for QSPI 
+1.13 JTAG interface for QSPI  
 _**DONE**_   
 1.14 Boot microSD interface for Zynq PS SDIO  
 Will be added on 26.11.2017 (Issue [42](https://github.com/subutai-io/subutai-router/issues/42))   
