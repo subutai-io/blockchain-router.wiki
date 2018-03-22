@@ -1,6 +1,6 @@
-# Welcome to the subutai-router wiki
+# Welcome to the blockchain-router wiki
 
-**[Subutai Router Main Page](https://github.com/subutai-io/subutai-router/wiki/SUBUTAI%E2%84%A2---ROUTER---2.0)**   
+**[Subutai Blockchain Router Main Page](https://github.com/subutai-io/subutai-router/wiki/SUBUTAI%E2%84%A2---ROUTER---2.0)**   
 
 **First Time Boot Process & Boot and RFS Sources**   
 
